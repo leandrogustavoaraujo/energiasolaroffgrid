@@ -1,6 +1,6 @@
 (() => {
   const products = {
-    'https://pay.wiapy.com/yhtHl0yRZTdk': { name: 'Guia Off Grid — Apostila', value: 29.90 }
+    'https://pay.wiapy.com/pmwEJzqqQxL': { name: 'Guia Off Grid — Apostila', value: 29.90 }
   };
   const parameters = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'src', 'sck', 'fbclid', 'gclid'];
   const incoming = new URLSearchParams(window.location.search);
